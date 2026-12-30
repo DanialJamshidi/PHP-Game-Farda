@@ -1,0 +1,66 @@
+@charset "utf-8";
+/* CSS Document */
+body{
+	direction: rtl;
+	background-color: #C8C8C8;
+}
+.header{
+	text-align: center;
+	background-color: #FF0004;
+	color: #FFFFFF;
+	padding-bottom: 20px;
+	padding-top: 20px;
+}
+.menu{
+	background-color: #4D4D4D;
+	text-align: center;
+	padding-bottom: 5px;
+	padding-top: 5px;
+}
+.menu li{
+	width: 100px;
+	background-color: #FFFFFF;
+	text-align: center;
+	border-radius: 10px;
+	padding: 5px;
+	display: inline-table;
+}
+.menu a{
+	text-decoration: none;
+}
+.menu li:hover{
+	background-color: #FFBA6D;
+	font-weight: bold;
+}
+.main{
+	text-align: center;
+	padding-bottom: 20px;
+	padding-top: 20px;
+}
+.main img{
+	width: 200px;
+	height: 200px;
+	border: 1px solid #000000;
+	border-radius: 10px;
+}
+.footer{
+	background-color: #000000;
+	color: #FFFFFF;
+	height: 200px;
+	
+}
+.footer div{
+	width: 31%;
+	text-align: center;
+	padding: 13px;
+	float: right;
+}
+.frm{
+	background-color: aqua;
+	text-align: center;
+	width: 50%;
+	padding-bottom: 20px;
+	padding-top: 20px;
+	margin: 20px auto;
+	border-radius: 10px;
+		}
